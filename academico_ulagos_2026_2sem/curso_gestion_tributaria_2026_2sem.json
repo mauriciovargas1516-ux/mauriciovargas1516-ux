@@ -1,0 +1,440 @@
+{
+  "actualizado": "2026-12-22 00:50:23",
+  "codigo": "EFDI-245",
+  "asignatura": "Gestion Tributaria Para La Toma De Decisiones",
+  "docente": "Richard Arnoldo Villanueva Soto",
+  "periodo": "2026-2SEM",
+  "moodle_id": 4056,
+  "estado": "Aprobado Matematicamente (Piso 4.5 | Falta Producto RA2 miercoles 23)",
+  "evaluacion_pendiente": {
+    "nombre": "Evaluacion Producto RA-02",
+    "fecha": "2026-12-23",
+    "horario": "14:15 a 16:00 horas",
+    "modalidad": "Presencial",
+    "ponderacion_curso_pct": 20.0,
+    "apuntes_tema2": [
+      "Rentas Primera Segunda Categoria.pdf",
+      "Gastos Necesarios Aceptados.pdf",
+      "Regimenes Tributarios Chile.pdf",
+      "Gastos Necesarios y Rechazados.pdf",
+      "Gestion Tributaria Toma Decisiones.pdf"
+    ]
+  },
+  "notas_oficiales": {
+    "ra1": {
+      "ponderacion": 0.5,
+      "proceso_60": {
+        "Eval_Proceso N1 (100%)": 4.5
+      },
+      "producto_40": {
+        "Eval_Producto (100%)": 5.8
+      },
+      "nota_total": 5.02
+    },
+    "ra2": {
+      "ponderacion": 0.5,
+      "proceso_60": {
+        "Eval_Proceso N1 (100%)": 6.1
+      },
+      "producto_40": {
+        "Eval_Producto (100%)": null
+      },
+      "nota_total": null
+    },
+    "base_asegurada_80pct": 4.34,
+    "piso_con_1_0": 4.54,
+    "meta_5_0_en_miercoles": 3.3,
+    "meta_5_5_en_miercoles": 5.8,
+    "techo_con_7_0": 5.74,
+    "escenarios": [
+      {
+        "nota_miercoles": 1.0,
+        "ra2_final": 4.06,
+        "nota_final_exacta": 4.54,
+        "nota_final_1dec": 4.5
+      },
+      {
+        "nota_miercoles": 2.0,
+        "ra2_final": 4.46,
+        "nota_final_exacta": 4.74,
+        "nota_final_1dec": 4.7
+      },
+      {
+        "nota_miercoles": 3.0,
+        "ra2_final": 4.86,
+        "nota_final_exacta": 4.94,
+        "nota_final_1dec": 4.9
+      },
+      {
+        "nota_miercoles": 3.3,
+        "ra2_final": 4.98,
+        "nota_final_exacta": 5.0,
+        "nota_final_1dec": 5.0
+      },
+      {
+        "nota_miercoles": 4.0,
+        "ra2_final": 5.26,
+        "nota_final_exacta": 5.14,
+        "nota_final_1dec": 5.1
+      },
+      {
+        "nota_miercoles": 5.0,
+        "ra2_final": 5.66,
+        "nota_final_exacta": 5.34,
+        "nota_final_1dec": 5.3
+      },
+      {
+        "nota_miercoles": 5.8,
+        "ra2_final": 5.98,
+        "nota_final_exacta": 5.5,
+        "nota_final_1dec": 5.5
+      },
+      {
+        "nota_miercoles": 6.0,
+        "ra2_final": 6.06,
+        "nota_final_exacta": 5.54,
+        "nota_final_1dec": 5.5
+      },
+      {
+        "nota_miercoles": 7.0,
+        "ra2_final": 6.46,
+        "nota_final_exacta": 5.74,
+        "nota_final_1dec": 5.7
+      }
+    ]
+  },
+  "grupos_curso": [
+    {
+      "grupo": "Grupo-01",
+      "integrantes": "Schnaber-Paillan"
+    },
+    {
+      "grupo": "Grupo-02",
+      "integrantes": "Vargas-Benavides",
+      "caso_ra2": "Andes Data Analytics SpA",
+      "caso_iva": "Maestranza Bio-Bio Ltda."
+    },
+    {
+      "grupo": "Grupo-03",
+      "integrantes": "Angulo-Hant"
+    },
+    {
+      "grupo": "Grupo-04",
+      "integrantes": "Retamal-Vera"
+    },
+    {
+      "grupo": "Grupo-05",
+      "integrantes": "Alarcon-Martinez"
+    },
+    {
+      "grupo": "Grupo-06",
+      "integrantes": "Arriagada-Diaz"
+    },
+    {
+      "grupo": "Grupo-07",
+      "integrantes": "Aguila-Mardof"
+    },
+    {
+      "grupo": "Grupo-08",
+      "integrantes": "Barria Leal"
+    }
+  ],
+  "hitos_semestre": [
+    {
+      "fecha": "2026-08-25",
+      "hito": "Cierre Foro importancia impuestos"
+    },
+    {
+      "fecha": "2026-08-27",
+      "hito": "Evaluacion Diagnostica"
+    },
+    {
+      "fecha": "2026-09-01",
+      "hito": "Entrega Caso Pamela y Fernando"
+    },
+    {
+      "fecha": "2026-09-23",
+      "hito": "Entrega Caso El Espejo Tributario (Facturas Falsas)"
+    },
+    {
+      "fecha": "2026-09-25",
+      "hito": "Evaluacion N1 Presencial (11:30-13:15, sala F203)"
+    },
+    {
+      "fecha": "2026-11-26",
+      "hito": "Entrega Casos IVA y Toma de Decisiones"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hito": "Clase virtual PAES (14:15-16:00)"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hito": "Entrega Word Caso Regimenes Tributarios (23:55)"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hito": "Evaluacion Producto RA-02 Presencial (14:15-16:00)"
+    }
+  ],
+  "datos_idelfos": {
+    "codigo": "EFDI-245",
+    "asignatura": "Gestión Tributaria para la Toma de Decisiones",
+    "seccion": 1,
+    "anio": 2026,
+    "periodo": "2SEM",
+    "sede": "Osorno",
+    "horario_idelfos": "Miércoles 09:25 - 10:25",
+    "sala_idelfos": "F102 (SALA F 102)",
+    "prerrequisitos": "Sin Prerrequisitos Registrados",
+    "horario_prueba_ra2_moodle": "2026-12-23 14:15 - 16:00 (Presencial)",
+    "total_inscritos": 22,
+    "con_grupo_moodle": 16,
+    "sin_grupo_moodle": 6,
+    "compartidos_con_fdic28": 6
+  },
+  "nomina_estudiantes": [
+    {
+      "n": 1,
+      "rut": "20624239-6",
+      "apellido_paterno": "AGUILA",
+      "apellido_materno": "OYARZÚN",
+      "nombres": "KARLA VALENTINA",
+      "nombre_completo": "AGUILA OYARZÚN, KARLA VALENTINA",
+      "grupo_moodle": "Grupo-07",
+      "pareja_moodle": "Aguila-Mardorf",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 2,
+      "rut": "21498241-2",
+      "apellido_paterno": "ALARCÓN",
+      "apellido_materno": "ALMONACID",
+      "nombres": "KATHERINE PRISCILA",
+      "nombre_completo": "ALARCÓN ALMONACID, KATHERINE PRISCILA",
+      "grupo_moodle": "Grupo-05",
+      "pareja_moodle": "Alarcón-Martínez",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 3,
+      "rut": "21559477-7",
+      "apellido_paterno": "ANGULO",
+      "apellido_materno": "PADILLA",
+      "nombres": "MAIRA NOEMÍ",
+      "nombre_completo": "ANGULO PADILLA, MAIRA NOEMÍ",
+      "grupo_moodle": "Grupo-03",
+      "pareja_moodle": "Angulo-Hanf",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 4,
+      "rut": "21406869-9",
+      "apellido_paterno": "ARRIAGADA",
+      "apellido_materno": "ARAVENA",
+      "nombres": "JAVIERA IGNACIA",
+      "nombre_completo": "ARRIAGADA ARAVENA, JAVIERA IGNACIA",
+      "grupo_moodle": "Grupo-06",
+      "pareja_moodle": "Arriagada-Díaz",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 5,
+      "rut": "20771407-0",
+      "apellido_paterno": "BARRIA",
+      "apellido_materno": "URIBE",
+      "nombres": "YASMIN ALEJANDRA",
+      "nombre_completo": "BARRIA URIBE, YASMIN ALEJANDRA",
+      "grupo_moodle": "Grupo-08",
+      "pareja_moodle": "Barria-Leal",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 6,
+      "rut": "21548729-6",
+      "apellido_paterno": "BENAVIDES",
+      "apellido_materno": "HUAIQUIPÁN",
+      "nombres": "CARLOS JAVIER",
+      "nombre_completo": "BENAVIDES HUAIQUIPÁN, CARLOS JAVIER",
+      "grupo_moodle": "Grupo-02",
+      "pareja_moodle": "Vargas-Benavides",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 7,
+      "rut": "21890400-9",
+      "apellido_paterno": "BRAVO",
+      "apellido_materno": "LEAL",
+      "nombres": "HUGO JEAN LUCA",
+      "nombre_completo": "BRAVO LEAL, HUGO JEAN LUCA",
+      "grupo_moodle": "Sin grupo",
+      "pareja_moodle": "Sin asignar en casos Moodle",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 8,
+      "rut": "21604258-1",
+      "apellido_paterno": "BUSTOS",
+      "apellido_materno": "BARRIENTOS",
+      "nombres": "SEBASTIÁN IGNACIO",
+      "nombre_completo": "BUSTOS BARRIENTOS, SEBASTIÁN IGNACIO",
+      "grupo_moodle": "Sin grupo",
+      "pareja_moodle": "Sin asignar en casos Moodle",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 9,
+      "rut": "21495337-4",
+      "apellido_paterno": "DÍAZ",
+      "apellido_materno": "CISTERNA",
+      "nombres": "VALENTINA PAZ",
+      "nombre_completo": "DÍAZ CISTERNA, VALENTINA PAZ",
+      "grupo_moodle": "Grupo-06",
+      "pareja_moodle": "Arriagada-Díaz",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 10,
+      "rut": "22012862-8",
+      "apellido_paterno": "FLORES",
+      "apellido_materno": "MOMBERG",
+      "nombres": "JUAN PABLO MAURICIO",
+      "nombre_completo": "FLORES MOMBERG, JUAN PABLO MAURICIO",
+      "grupo_moodle": "Sin grupo",
+      "pareja_moodle": "Sin asignar en casos Moodle",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 11,
+      "rut": "21697983-4",
+      "apellido_paterno": "GONZÁLEZ",
+      "apellido_materno": "HERRERA",
+      "nombres": "IGNACIO DANIEL",
+      "nombre_completo": "GONZÁLEZ HERRERA, IGNACIO DANIEL",
+      "grupo_moodle": "Sin grupo",
+      "pareja_moodle": "Sin asignar en casos Moodle",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 12,
+      "rut": "20523395-4",
+      "apellido_paterno": "HANF",
+      "apellido_materno": "MEZA",
+      "nombres": "ALBERTO HUMBERTO",
+      "nombre_completo": "HANF MEZA, ALBERTO HUMBERTO",
+      "grupo_moodle": "Grupo-03",
+      "pareja_moodle": "Angulo-Hanf",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 13,
+      "rut": "22243643-5",
+      "apellido_paterno": "JIMÉNEZ",
+      "apellido_materno": "FUENTES",
+      "nombres": "ANGELO ANDRÉS",
+      "nombre_completo": "JIMÉNEZ FUENTES, ANGELO ANDRÉS",
+      "grupo_moodle": "Sin grupo",
+      "pareja_moodle": "Sin asignar en casos Moodle",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 14,
+      "rut": "20949976-2",
+      "apellido_paterno": "LEAL",
+      "apellido_materno": "BESEMER",
+      "nombres": "YAZMIN CONSTANZA",
+      "nombre_completo": "LEAL BESEMER, YAZMIN CONSTANZA",
+      "grupo_moodle": "Grupo-08",
+      "pareja_moodle": "Barria-Leal",
+      "tambien_en_fdic28": true
+    },
+    {
+      "n": 15,
+      "rut": "20523414-4",
+      "apellido_paterno": "MARDORF",
+      "apellido_materno": "CANCINO",
+      "nombres": "KARIN NICOLE",
+      "nombre_completo": "MARDORF CANCINO, KARIN NICOLE",
+      "grupo_moodle": "Grupo-07",
+      "pareja_moodle": "Aguila-Mardorf",
+      "tambien_en_fdic28": true
+    },
+    {
+      "n": 16,
+      "rut": "21557636-1",
+      "apellido_paterno": "MARTÍNEZ",
+      "apellido_materno": "BELLO",
+      "nombres": "VALENTINA NOEMÍ",
+      "nombre_completo": "MARTÍNEZ BELLO, VALENTINA NOEMÍ",
+      "grupo_moodle": "Grupo-05",
+      "pareja_moodle": "Alarcón-Martínez",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 17,
+      "rut": "21412874-8",
+      "apellido_paterno": "OYARZO",
+      "apellido_materno": "VILLARROEL",
+      "nombres": "CARLOS FRANCISCO",
+      "nombre_completo": "OYARZO VILLARROEL, CARLOS FRANCISCO",
+      "grupo_moodle": "Sin grupo",
+      "pareja_moodle": "Sin asignar en casos Moodle",
+      "tambien_en_fdic28": true
+    },
+    {
+      "n": 18,
+      "rut": "21478107-7",
+      "apellido_paterno": "PAILLAN",
+      "apellido_materno": "GARRIDO",
+      "nombres": "VALENTINA CONSTANZA",
+      "nombre_completo": "PAILLAN GARRIDO, VALENTINA CONSTANZA",
+      "grupo_moodle": "Grupo-01",
+      "pareja_moodle": "Schnabel-Paillan",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 19,
+      "rut": "21200888-5",
+      "apellido_paterno": "RETAMAL",
+      "apellido_materno": "BÓRQUEZ",
+      "nombres": "LORETO VICTORIA",
+      "nombre_completo": "RETAMAL BÓRQUEZ, LORETO VICTORIA",
+      "grupo_moodle": "Grupo-04",
+      "pareja_moodle": "Retamal-Vera",
+      "tambien_en_fdic28": true
+    },
+    {
+      "n": 20,
+      "rut": "21395701-5",
+      "apellido_paterno": "SCHNABEL",
+      "apellido_materno": "MARTÍNEZ",
+      "nombres": "HAASLER JAVIERA",
+      "nombre_completo": "SCHNABEL MARTÍNEZ, HAASLER JAVIERA",
+      "grupo_moodle": "Grupo-01",
+      "pareja_moodle": "Schnabel-Paillan",
+      "tambien_en_fdic28": false
+    },
+    {
+      "n": 21,
+      "rut": "20953073-2",
+      "apellido_paterno": "VARGAS",
+      "apellido_materno": "ORTEGA",
+      "nombres": "MAURICIO ALEJANDRO",
+      "nombre_completo": "VARGAS ORTEGA, MAURICIO ALEJANDRO",
+      "grupo_moodle": "Grupo-02",
+      "pareja_moodle": "Vargas-Benavides",
+      "tambien_en_fdic28": true
+    },
+    {
+      "n": 22,
+      "rut": "20941827-4",
+      "apellido_paterno": "VERA",
+      "apellido_materno": "LORCA",
+      "nombres": "SEBASTIAN IGNACIO",
+      "nombre_completo": "VERA LORCA, SEBASTIAN IGNACIO",
+      "grupo_moodle": "Grupo-04",
+      "pareja_moodle": "Retamal-Vera",
+      "tambien_en_fdic28": true
+    }
+  ]
+}

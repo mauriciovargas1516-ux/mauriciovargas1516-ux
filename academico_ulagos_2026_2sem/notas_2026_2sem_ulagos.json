@@ -1,0 +1,500 @@
+{
+  "actualizado": "2026-12-22 01:26:59",
+  "periodo": "2026-2SEM",
+  "carrera": "Ingenieria Comercial - ULagos",
+  "ramos": {
+    "FDIC28": {
+      "nombre": "Desarrollo y Gestion Territorial",
+      "estado": "Aprobado Definitivo (4.1)",
+      "ra1": {
+        "ponderacion": 0.5,
+        "proceso_peso": 0.6,
+        "proceso_detalle": {
+          "Proceso 1 (33%)": 4.8,
+          "Proceso 2 (33%)": 5.1,
+          "Proceso 3 (34%)": 4.1
+        },
+        "promedio_proceso": 4.66,
+        "producto_peso": 0.4,
+        "promedio_producto": 3.3,
+        "nota_total": 4.12
+      },
+      "ra2": {
+        "ponderacion": 0.5,
+        "proceso_peso": 0.6,
+        "proceso_detalle": {
+          "Proceso 1 (33%)": 5.6,
+          "Proceso 2 (33%)": 3.7,
+          "Proceso 3 (34%)": 2.9
+        },
+        "promedio_proceso": 4.06,
+        "producto_peso": 0.4,
+        "promedio_producto": 4.3,
+        "nota_total": 4.15
+      },
+      "meta_40_producto_ra2": 3.61,
+      "estado_proyectado": "Aprobado Definitivo",
+      "asistencia": {
+        "clases": 20,
+        "bloques_totales": 30,
+        "bloques_presentes": 28,
+        "justificados": 0,
+        "porcentaje": 93.33
+      },
+      "nota_final": 4.1,
+      "acta_privada": "~/notas_privadas/carrera_ingeco/acta_gestion_territorial_2026_2sem.json",
+      "grupo_ra2": 10,
+      "desglose_producto_ra2_parte1": {
+        "poster_15": 5.25,
+        "exposicion_20": 5.97,
+        "defensa_65": 3.5,
+        "exacto": 4.2565,
+        "acta": 4.3
+      },
+      "parte2_voluntaria": {
+        "fecha": "2026-12-22 10:30",
+        "regla": "10% Parte I + 90% Parte II (voluntaria)",
+        "decision_mauricio": "No rinde (Aprobado Definitivo 4.1 / exacto 4.14)",
+        "companero_oliver_munoz": {
+          "actual_acta": 3.9,
+          "exacto": 3.85,
+          "necesita_parte2_para_395": 4.86,
+          "necesita_parte2_para_400": 5.13
+        }
+      },
+      "resumen_curso": {
+        "total_estudiantes": 30,
+        "aprobados_acta": 21,
+        "tasa_aprobacion_pct": 70.0,
+        "en_disputa_parte2": 6,
+        "eliminados_matematicamente": 3,
+        "promedio_curso": 4.17,
+        "nota_max_curso": 5.8,
+        "nota_min_curso": 2.3,
+        "techo_defensa_oral": 3.5
+      }
+    },
+    "FDIC26": {
+      "nombre": "Evaluacion Integrada de Proyectos",
+      "estado": "Rendida (esperando nota unificada Producto RA2: informe + defensa + prueba 21-12)",
+      "ra1": {
+        "ponderacion": 0.5,
+        "proceso_peso": 0.5,
+        "proceso_detalle": {
+          "Proceso 1 (50%)": 3.3,
+          "Proceso 2 (50%)": 3.6
+        },
+        "promedio_proceso": 3.45,
+        "producto_peso": 0.5,
+        "promedio_producto": 3.5,
+        "nota_total": 3.48
+      },
+      "ra2": {
+        "ponderacion": 0.5,
+        "proceso_peso": 0.5,
+        "proceso_detalle": {
+          "Proceso 1 (50%)": 4.4,
+          "Proceso 2 (50%)": 2.0
+        },
+        "promedio_proceso": 3.2,
+        "producto_peso": 0.5,
+        "promedio_producto": null,
+        "nota_total": null
+      },
+      "meta_40_producto_ra2": 5.84,
+      "proyecto": "Carton Vivo Osorno",
+      "desglose_producto_ra2": {
+        "actualizado": "2026-12-17 12:53:06",
+        "fuente_ponderaciones": "Estimacion companeros (Josue y Yazmin) - pendiente rubrica oficial",
+        "peso_trabajo_en_prod_ra2": 0.5,
+        "peso_prueba_en_prod_ra2": 0.5,
+        "peso_informe_en_trabajo": 0.2,
+        "peso_defensa_en_trabajo": 0.8,
+        "ppt_ubicacion": "Por confirmar (habitualmente incluida en 80% defensa o 20% informe)",
+        "peso_ppt_separada": null,
+        "meta_producto_ra2_40": 5.84,
+        "suma_trabajo_mas_prueba_40": 11.68,
+        "minimo_eliminacion_trabajo_40": 4.68,
+        "minimo_teorico_si_redondea_395": 4.28,
+        "defensa_minima_por_informe_40": {
+          "inf_4.0": 4.85,
+          "inf_5.0": 4.6,
+          "inf_6.0": 4.35,
+          "inf_7.0": 4.1
+        },
+        "escenarios_informe_defensa_lunes": {
+          "def_4.0": {
+            "inf_4.0": {
+              "trabajo": 4.0,
+              "lunes_necesario": 7.68,
+              "eliminado_para_40": true
+            },
+            "inf_5.0": {
+              "trabajo": 4.2,
+              "lunes_necesario": 7.48,
+              "eliminado_para_40": true
+            },
+            "inf_6.0": {
+              "trabajo": 4.4,
+              "lunes_necesario": 7.28,
+              "eliminado_para_40": true
+            },
+            "inf_7.0": {
+              "trabajo": 4.6,
+              "lunes_necesario": 7.08,
+              "eliminado_para_40": true
+            }
+          },
+          "def_4.5": {
+            "inf_4.0": {
+              "trabajo": 4.4,
+              "lunes_necesario": 7.28,
+              "eliminado_para_40": true
+            },
+            "inf_5.0": {
+              "trabajo": 4.6,
+              "lunes_necesario": 7.08,
+              "eliminado_para_40": true
+            },
+            "inf_6.0": {
+              "trabajo": 4.8,
+              "lunes_necesario": 6.88,
+              "eliminado_para_40": false
+            },
+            "inf_7.0": {
+              "trabajo": 5.0,
+              "lunes_necesario": 6.68,
+              "eliminado_para_40": false
+            }
+          },
+          "def_5.0": {
+            "inf_4.0": {
+              "trabajo": 4.8,
+              "lunes_necesario": 6.88,
+              "eliminado_para_40": false
+            },
+            "inf_5.0": {
+              "trabajo": 5.0,
+              "lunes_necesario": 6.68,
+              "eliminado_para_40": false
+            },
+            "inf_6.0": {
+              "trabajo": 5.2,
+              "lunes_necesario": 6.48,
+              "eliminado_para_40": false
+            },
+            "inf_7.0": {
+              "trabajo": 5.4,
+              "lunes_necesario": 6.28,
+              "eliminado_para_40": false
+            }
+          },
+          "def_5.5": {
+            "inf_4.0": {
+              "trabajo": 5.2,
+              "lunes_necesario": 6.48,
+              "eliminado_para_40": false
+            },
+            "inf_5.0": {
+              "trabajo": 5.4,
+              "lunes_necesario": 6.28,
+              "eliminado_para_40": false
+            },
+            "inf_6.0": {
+              "trabajo": 5.6,
+              "lunes_necesario": 6.08,
+              "eliminado_para_40": false
+            },
+            "inf_7.0": {
+              "trabajo": 5.8,
+              "lunes_necesario": 5.88,
+              "eliminado_para_40": false
+            }
+          },
+          "def_6.0": {
+            "inf_4.0": {
+              "trabajo": 5.6,
+              "lunes_necesario": 6.08,
+              "eliminado_para_40": false
+            },
+            "inf_5.0": {
+              "trabajo": 5.8,
+              "lunes_necesario": 5.88,
+              "eliminado_para_40": false
+            },
+            "inf_6.0": {
+              "trabajo": 6.0,
+              "lunes_necesario": 5.68,
+              "eliminado_para_40": false
+            },
+            "inf_7.0": {
+              "trabajo": 6.2,
+              "lunes_necesario": 5.48,
+              "eliminado_para_40": false
+            }
+          },
+          "def_6.5": {
+            "inf_4.0": {
+              "trabajo": 6.0,
+              "lunes_necesario": 5.68,
+              "eliminado_para_40": false
+            },
+            "inf_5.0": {
+              "trabajo": 6.2,
+              "lunes_necesario": 5.48,
+              "eliminado_para_40": false
+            },
+            "inf_6.0": {
+              "trabajo": 6.4,
+              "lunes_necesario": 5.28,
+              "eliminado_para_40": false
+            },
+            "inf_7.0": {
+              "trabajo": 6.6,
+              "lunes_necesario": 5.08,
+              "eliminado_para_40": false
+            }
+          },
+          "def_7.0": {
+            "inf_4.0": {
+              "trabajo": 6.4,
+              "lunes_necesario": 5.28,
+              "eliminado_para_40": false
+            },
+            "inf_5.0": {
+              "trabajo": 6.6,
+              "lunes_necesario": 5.08,
+              "eliminado_para_40": false
+            },
+            "inf_6.0": {
+              "trabajo": 6.8,
+              "lunes_necesario": 4.88,
+              "eliminado_para_40": false
+            },
+            "inf_7.0": {
+              "trabajo": 7.0,
+              "lunes_necesario": 4.68,
+              "eliminado_para_40": false
+            }
+          }
+        }
+      },
+      "estado_proyectado": "En espera de publicacion unificada (Meta 5.84 en Producto RA2)",
+      "asistencia": {
+        "clases": 16,
+        "bloques_totales": 32,
+        "bloques_presentes": 30,
+        "justificados": 0,
+        "porcentaje": 93.75,
+        "nota": "Ausencia 17-12 proyecta 88.24% (30/34)"
+      },
+      "docente": "Luz Maria Ferrada Borquez",
+      "delegada_curso": "Milenca Silva",
+      "inscritos_curso": 29,
+      "fecha_prueba_ra2": "2026-12-21 16:15 (Rendida en sala F201)",
+      "ficha_privada": "~/notas_privadas/carrera_ingeco/curso_proyectos_2026_2sem.json"
+    },
+    "FDIC27": {
+      "nombre": "Finanzas Avanzadas",
+      "estado": "Reprobado matematicamente (max real 3.44 con 7.0; incluso con Tarea=7.0 daba max 3.55)",
+      "ra1": {
+        "ponderacion": 0.4,
+        "proceso_detalle": {
+          "Control 1 (15%)": 4.3,
+          "Control 2 (15%)": 4.0,
+          "Tareas (10%)": 6.8,
+          "Taller (60%)": 3.9
+        },
+        "promedio_proceso": 4.26,
+        "nota_total": 3.68,
+        "producto_detalle": {
+          "Prueba de producto (100%)": 2.8
+        },
+        "promedio_producto": 2.8
+      },
+      "ra2": {
+        "ponderacion": 0.3,
+        "proceso_detalle": {
+          "Control (30%)": 2.3,
+          "Taller (60%)": 2.8,
+          "Tareas (10%)": 4.2
+        },
+        "promedio_proceso": 2.79,
+        "nota_total": 2.27,
+        "producto_detalle": {
+          "Prueba de producto (100%)": 1.5
+        },
+        "promedio_producto": 1.5
+      },
+      "ra3": {
+        "ponderacion": 0.3,
+        "proceso_peso": 0.6,
+        "proceso_detalle": {
+          "Control (30%)": 1.6,
+          "Taller (60%)": 3.2,
+          "Tareas (10%)": 1.0
+        },
+        "promedio_proceso": 2.5,
+        "producto_peso": 0.4,
+        "producto_detalle": {
+          "Prueba de producto (100%)": null
+        },
+        "promedio_producto": null,
+        "nota_total": null
+      },
+      "nota_maxima_posible": 3.44,
+      "estado_proyectado": "Reprobado (destraba FDIC33)",
+      "fecha_prueba_ra3": "2026-12-22 (Martes)",
+      "diagnostico_matematico": {
+        "acumulado_70pct": 2.153,
+        "ra3_necesario_para_40": 6.16,
+        "ra3_maximo_real_con_7_en_prueba": 4.3,
+        "nota_final_maxima_real": 3.443,
+        "nota_final_minima_real": 2.723,
+        "techo_si_hubiera_entregado_tarea_70": 3.551,
+        "prueba_para_piso_30": 3.31,
+        "aprobacion_directa_posible": false,
+        "prioridad_estudio": "0% (reprobado matematicamente; solo evaluar si existe examen de repeticion con piso <= 3.4)"
+      },
+      "asistencia": {
+        "clases": 27,
+        "bloques_totales": 54,
+        "bloques_presentes": 46,
+        "justificados": 0,
+        "porcentaje": 85.19
+      },
+      "docente": "Camila Bustos Rosas",
+      "creditos_sct": 5,
+      "prerrequisito": "FDIC16",
+      "sala_idelfos": "LFONO (Laboratorio de Fonoaudiologia)",
+      "horario_idelfos": "Lunes 08:30 - 09:15",
+      "inscritos_curso": 38,
+      "ficha_privada": "~/notas_privadas/carrera_ingeco/curso_finanzas_avanzadas_2026_2sem.json",
+      "nomina_privada": "~/notas_privadas/carrera_ingeco/nomina_finanzas_avanzadas_2026_2sem.csv"
+    },
+    "EFDI-245": {
+      "nombre": "Gestion Tributaria Para La Toma De Decisiones",
+      "estado": "Aprobado Matematicamente (Piso 4.5 | Producto RA2 23-12 14:15)",
+      "estado_proyectado": "Aprobado Confirmado (Piso 4.54 | Meta 5.0 con 3.3)",
+      "asistencia": {
+        "clases": 15,
+        "bloques_totales": 30,
+        "bloques_presentes": 24,
+        "justificados": 0,
+        "porcentaje": 80.0
+      },
+      "fecha_prueba_ra2": "2026-12-23 14:15 - 16:00 (Miercoles, Presencial)",
+      "diagnostico_matematico": {
+        "ra1_50pct": 5.02,
+        "proceso_ra2_30pct": 6.1,
+        "base_asegurada_80pct": 4.34,
+        "piso_final_con_1_0": 4.54,
+        "nota_miercoles_para_5_0": 3.3,
+        "nota_miercoles_para_5_5": 5.8,
+        "techo_final_con_7_0": 5.74,
+        "estado": "Aprobado matematicamente sin riesgo (piso 4.54); prueba 14:15-16:00 define nota final entre 4.5 y 5.7"
+      },
+      "ra1": {
+        "ponderacion": 0.5,
+        "proceso_peso": 0.6,
+        "proceso_detalle": {
+          "Eval_Proceso N°1 (100%)": 4.5
+        },
+        "promedio_proceso": 4.5,
+        "producto_peso": 0.4,
+        "producto_detalle": {
+          "Eval_Producto (100%)": 5.8
+        },
+        "promedio_producto": 5.8,
+        "nota_total": 5.02
+      },
+      "ra2": {
+        "ponderacion": 0.5,
+        "proceso_peso": 0.6,
+        "proceso_detalle": {
+          "Eval_Proceso N°1 (100%)": 6.1
+        },
+        "promedio_proceso": 6.1,
+        "producto_peso": 0.4,
+        "producto_detalle": {
+          "Eval_Producto (100%)": null
+        },
+        "promedio_producto": null,
+        "nota_total": null
+      },
+      "ficha_privada": "~/notas_privadas/carrera_ingeco/curso_gestion_tributaria_2026_2sem.json",
+      "sala_idelfos": "F102 (SALA F 102)",
+      "horario_idelfos": "Miércoles 14:15 - 10:25",
+      "inscritos_curso": 22,
+      "nomina_privada": "~/notas_privadas/carrera_ingeco/nomina_gestion_tributaria_2026_2sem.csv"
+    },
+    "EFIN-446": {
+      "nombre": "A3: Introduccion Al Deporte Paralimpico",
+      "estado": "En Proceso",
+      "estado_proyectado": "Reprobado / Pendiente",
+      "asistencia": {
+        "registrada_en_portal": false
+      }
+    }
+  },
+  "escenario_cierre": {
+    "actualizado": "2026-12-22 00:45:18",
+    "aprobados_proyectados": 2,
+    "en_disputa": 1,
+    "reprobados": 2,
+    "total_ramos": 5,
+    "rango_aprobacion_semestre": "40% - 60%",
+    "ramos_en_disputa": [
+      "FDIC26"
+    ],
+    "pendiente_repetir_seguro": [
+      "FDIC27",
+      "EFIN-446"
+    ],
+    "aprobados_confirmados": 2
+  },
+  "asistencia_global": {
+    "actualizado": "2026-12-17 14:57:17",
+    "porcentaje": 87.7,
+    "bloques_presentes": 128,
+    "bloques_totales": 146,
+    "asignaturas_registradas": 4
+  },
+  "escenario_malla": {
+    "actualizado": "2026-12-22 00:45:18",
+    "base_actual": "56/62 (90.3%)",
+    "piso_sin_proyectos": "57/62 (91.9%)",
+    "techo_con_proyectos": "58/62 (93.5%)",
+    "aprobados_semestre": [
+      "FDIC28",
+      "EFDI-245"
+    ],
+    "en_disputa": [
+      "FDIC26"
+    ],
+    "reprobados_semestre": [
+      "FDIC27",
+      "EFIN-446"
+    ],
+    "hitos_titulacion": [
+      "FDIC33 (realizada, bloqueada por FDIC27)",
+      "FDIC35 (Trabajo Titulacion)"
+    ],
+    "aprobados_confirmados_semestre": [
+      "FDIC28",
+      "EFDI-245"
+    ]
+  },
+  "estrategia_estudio_actual": {
+    "actualizado": "2026-12-22 00:45:18",
+    "hasta_lunes_21_dic": {
+      "FDIC26_Proyectos": "90% - 100% (Meta 5.84 Producto RA2 / apuntar a 6.0)",
+      "EFDI-245_Tributaria": "0% - 10% (Solo repaso ligero)",
+      "FDIC27_Finanzas": "0% (Tope 3.55 sin examen)"
+    },
+    "desde_lunes_tarde_a_miercoles_23": {
+      "EFDI-245_Tributaria": "100% (Subir promedio final)"
+    },
+    "miercoles_23_1415": "EFDI-245 ya aprobado (piso 4.54): repasar 5 PDFs Tema 2 para cerrar sobre 5.0 (necesita 3.3) o 5.5 (necesita 5.8)"
+  }
+}

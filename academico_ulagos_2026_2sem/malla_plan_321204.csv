@@ -1,0 +1,63 @@
+Semestre,SCT,Codigo,Asignatura,Estado,Nota_Final,Periodo
+1,5,CBA01,Administración General,APROBADO,5.9,2021-1SEM
+1,12,CBA02,Álgebra,APROBADO,4.4,2021-1SEM
+1,2,FDIC01,Taller de Formación Profesional I,APROBADO,6.5,2021-1SEM
+1,5,CBA03,Introducción a la Economía,APROBADO,6.7,2021-1SEM
+1,2,FIN08,Tecnología de Información I,APROBADO,6.4,2021-1SEM
+1,3,FIN01,Comunicación I,APROBADO,6.4,2021-1SEM
+2,5,CBA04,Gestión de Personas I,APROBADO,5.6,2021-2SEM
+2,12,CBA05,Cálculo I,APROBADO,4.5,2021-2SEM
+2,5,CBA06,Fundamentos Contables,APROBADO,5.3,2021-2SEM
+2,3,FDIC02,Ética,APROBADO,5.4,2021-2SEM
+2,2,FIN09,Tecnología de Información II,APROBADO,6.4,2021-2SEM
+2,2,EFIN-33,Electivo UFIN I (A1: Prevención Consumo Drogas y Alcohol),APROBADO,7.0,2021-2SEM
+2,2,FIN02,Ciudadanía para el buen vivir,APROBADO,6.3,2021-2SEM
+3,5,FDIC03,Desarrollo Organizacional,APROBADO,5.4,2022-1SEM
+3,8,CBA07,Cálculo II,APROBADO,6.6,2022-1SEM
+3,5,CBA08,Valoración y Contabilidad Empresarial,APROBADO,4.8,2022-1SEM
+3,5,CBA09,Microeconomía I,APROBADO,5.6,2022-1SEM
+3,3,FDIC04,Desarrollo Emprendedor,APROBADO,6.6,2022-1SEM
+3,2,FDIC05,Taller de Formación Profesional II,APROBADO,6.7,2022-1SEM
+3,3,FIN03,Inglés I,APROBADO,7.0,2022-1SEM
+4,5,FDIC06,Gestión de Personas II,APROBADO,6.0,2022-2SEM
+4,4,CBA10,Estadística I,APROBADO,5.7,2022-2SEM
+4,5,FDIC07,Contabilidad de Costos,APROBADO,4.5,2022-2SEM
+4,5,CBA11,Macroeconomía I,APROBADO,6.0,2022-2SEM
+4,5,FDIC08,Liderazgo y Negociación,APROBADO,5.4,2022-2SEM
+4,2,EFIN-11,Electivo UFIN II (A1: Sexualidad),APROBADO,4.9,2023-2SEM
+4,3,FIN04,Inglés II,APROBADO,5.2,2022-2SEM
+5,5,FDIC09,Administración Estratégica,APROBADO,5.0,2023-1SEM
+5,5,CBA12,Estadística II,APROBADO,5.6,2023-1SEM
+5,4,FDIC10,Planificación y Control Financiero,APROBADO,4.5,2023-1SEM
+5,5,FDIC11,Microeconomía II,APROBADO,5.2,2023-1SEM
+5,2,FDIC12,Taller de Formación Profesional III,APROBADO,5.7,2023-1SEM
+5,2,EFIN-273,Electivo UFIN III (A2: Investigación Artística y Creación),APROBADO,6.0,2025-1SEM
+5,3,FIN05,Inglés III,APROBADO,4.9,2023-1SEM
+5,6,FDIC13,Práctica Básica,APROBADO,6.3,2024-1SEM
+6,5,FDIC14,Investigación de Mercado,APROBADO,5.5,2023-2SEM
+6,5,FDIC15,Optimización de Operaciones,APROBADO,4.0,2023-2SEM
+6,5,FDIC16,Administración y Análisis Financiero,APROBADO,5.8,2023-2SEM
+6,5,FDIC17,Macroeconomía II,APROBADO,4.0,2023-2SEM
+6,5,FDIC18,Legislación de Empresa,APROBADO,5.0,2023-2SEM
+6,3,FIN06,Inglés IV,APROBADO,4.3,2023-2SEM
+7,5,FDIC19,Sistema de Información Gerencial,APROBADO,4.9,2024-1SEM
+7,5,FDIC20,Administración de Operaciones,APROBADO,4.3,2024-1SEM
+7,5,FDIC21,Creación de Empresa,APROBADO,5.2,2024-1SEM
+7,5,FDIC22,Econometría,APROBADO,4.2,2024-1SEM
+7,5,FDIC23,Taller de Investigación I,APROBADO,5.5,2024-1SEM
+7,2,EFIN-446,Electivo UFIN IV (A3: Introducción al Deporte Paralímpico),PENDIENTE,,2026-2SEM
+7,4,FDIC24,Inglés para Negocios I,APROBADO,7.0,2024-1SEM
+8,5,FDIC25,Marketing Estratégico,APROBADO,5.4,2024-2SEM
+8,5,FDIC26,Evaluación Integrada de Proyectos,CURSANDO 2026-2SEM,,2026-2SEM
+8,5,FDIC27,Finanzas Avanzadas,PENDIENTE,,2026-2SEM
+8,5,FDIC28,Desarrollo y Gestión Territorial,APROBADO,4.5,2026-2SEM
+8,5,FDIC29,Taller de Investigación II,APROBADO,5.5,2025-2SEM
+8,4,FDIC30,Inglés para Negocios II,APROBADO,5.1,2024-2SEM
+9,5,FDIC31,Taller Dirección Estratégica,APROBADO,4.6,2025-1SEM
+9,2,EFDI-114,Electivo Carrera I (Marketing Digital),APROBADO,5.6,2025-2SEM
+9,2,FDIC32,Taller de Negocios Internacionales,APROBADO,4.9,2025-1SEM
+9,5,FDIC33,Práctica Profesional,PENDIENTE,,
+9,4,FDIC34,Simulación de Negocios,APROBADO,6.2,2025-1SEM
+10,2,EFDI-245,Electivo Carrera II (Gestión Tributaria),APROBADO,4.8,2026-2SEM
+10,2,EFDI-223,Electivo Carrera III (Inteligencia Artificial),APROBADO,6.9,2025-1SEM
+10,28,FDIC35,Trabajo de Habilitación Profesional,PENDIENTE,,

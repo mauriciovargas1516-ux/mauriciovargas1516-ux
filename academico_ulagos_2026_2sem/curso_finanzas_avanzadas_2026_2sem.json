@@ -1,0 +1,508 @@
+{
+  "actualizado": "2026-12-22 01:26:59",
+  "codigo": "FDIC27",
+  "asignatura": "Finanzas Avanzadas",
+  "docente": "Camila Bustos Rosas",
+  "seccion": 1,
+  "periodo": "2026-2SEM",
+  "creditos_sct": 5,
+  "prerrequisito": "FDIC16",
+  "moodle_id": 4069,
+  "horario_idelfos": "Lunes 08:30 - 09:15",
+  "sala_idelfos": "LFONO (Laboratorio de Fonoaudiologia)",
+  "total_inscritos": 38,
+  "compartidos_fdic28": 16,
+  "compartidos_efdi245": 2,
+  "estado": "Reprobado matematicamente sin aprobacion directa (techo real 3.44 con 7.0 en Producto RA3)",
+  "impacto_malla": "Bloquea carga de nota de Practica Profesional (FDIC33, ya realizada dic 2024 - feb 2025)",
+  "notas_oficiales": {
+    "ra1": {
+      "ponderacion": 0.4,
+      "proceso_60": {
+        "Control 1 (15%)": 4.3,
+        "Control 2 (15%)": 4.0,
+        "Tareas (10%)": 6.8,
+        "Taller (60%)": 3.9,
+        "promedio": 4.26
+      },
+      "producto_40": {
+        "Prueba de producto (100%)": 2.8,
+        "promedio": 2.8
+      },
+      "nota_total": 3.68
+    },
+    "ra2": {
+      "ponderacion": 0.3,
+      "proceso_60": {
+        "Control (30%)": 2.3,
+        "Taller (60%)": 2.8,
+        "Tareas (10%)": 4.2,
+        "promedio": 2.79
+      },
+      "producto_40": {
+        "Prueba de producto (100%)": 1.5,
+        "promedio": 1.5
+      },
+      "nota_total": 2.27
+    },
+    "ra3": {
+      "ponderacion": 0.3,
+      "proceso_60": {
+        "Control (30%)": 1.6,
+        "Taller (60%)": 3.2,
+        "Tareas (10%)": 1.0,
+        "promedio": 2.5
+      },
+      "producto_40": {
+        "Prueba de producto (100%)": null,
+        "fecha": "2026-12-22 16:00"
+      },
+      "nota_total": null
+    }
+  },
+  "diagnostico_matematico": {
+    "acumulado_70pct": 2.153,
+    "ra3_necesario_para_400": 6.16,
+    "ra3_necesario_para_395": 5.99,
+    "escenario_real_tareas_10": {
+      "promedio_proceso_ra3": 2.5,
+      "ra3_max_con_7": 4.3,
+      "nota_final_max_con_7": 3.443,
+      "nota_final_min_con_1": 2.723,
+      "prueba_necesaria_para_400": 11.64,
+      "prueba_necesaria_para_300": 3.31,
+      "prueba_necesaria_para_350": 7.48
+    },
+    "escenario_hipotetico_tareas_70": {
+      "promedio_proceso_ra3": 3.1,
+      "ra3_max_con_7": 4.66,
+      "nota_final_max_con_7": 3.551,
+      "prueba_necesaria_para_400": 10.74,
+      "veredicto": "Tampoco era remontable aunque se hubiese entregado la Tarea RA3 con 7.0 (techo 3.55)."
+    }
+  },
+  "hitos_semestre": [
+    {
+      "fecha": "2026-08-25",
+      "hito": "Cierre Tarea Perspectiva individuo frente a riesgo (15:00)"
+    },
+    {
+      "fecha": "2026-09-08",
+      "hito": "Cierre Tarea activo financiero real y diversificacion (16:00)"
+    },
+    {
+      "fecha": "2026-09-29",
+      "hito": "Cierre Tarea Tema 1 (16:00)"
+    },
+    {
+      "fecha": "2026-10-04",
+      "hito": "Cierre Taller Frontera Eficiente (23:59)"
+    },
+    {
+      "fecha": "2026-10-13",
+      "hito": "Publicacion notas taller RA1 + inicio paro estudiantil"
+    },
+    {
+      "fecha": "2026-10-21",
+      "hito": "Control de lectura RA2 (movido del martes 20 al miercoles 21)"
+    },
+    {
+      "fecha": "2026-11-09",
+      "hito": "Taller flujo de caja Tema 2 (cierre 18:11)"
+    },
+    {
+      "fecha": "2026-12-15",
+      "hito": "Taller RA3 (Estructura de capital + dividendos)"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hito": "Cierre Tarea RA3 politica de dividendos escrita a mano (13:00) — no entregada (1.0)"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hito": "Prueba Producto RA3 (40% de RA3, 16:00)"
+    }
+  ],
+  "nomina_estudiantes": [
+    {
+      "n": 1,
+      "rut": "21764519-0",
+      "apellido_paterno": "ABARZÚA",
+      "apellido_materno": "SALDIVIA",
+      "nombres": "CONSTANZA DENISSE",
+      "nombre_completo": "ABARZÚA SALDIVIA, CONSTANZA DENISSE",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 2,
+      "rut": "21770064-7",
+      "apellido_paterno": "ALTAMIRANO",
+      "apellido_materno": "RUIZ",
+      "nombres": "DIEGO ESTEBAN",
+      "nombre_completo": "ALTAMIRANO RUIZ, DIEGO ESTEBAN",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 3,
+      "rut": "20842395-9",
+      "apellido_paterno": "ALVARADO",
+      "apellido_materno": "CAMPOS",
+      "nombres": "VALENTINA BELEN",
+      "nombre_completo": "ALVARADO CAMPOS, VALENTINA BELEN",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 4,
+      "rut": "21772818-5",
+      "apellido_paterno": "BARRIENTOS",
+      "apellido_materno": "VIDAL",
+      "nombres": "LAURA SOFÍA",
+      "nombre_completo": "BARRIENTOS VIDAL, LAURA SOFÍA",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 5,
+      "rut": "21443014-2",
+      "apellido_paterno": "BECERRA",
+      "apellido_materno": "MANCILLA",
+      "nombres": "RAQUEL FRANCISCA",
+      "nombre_completo": "BECERRA MANCILLA, RAQUEL FRANCISCA",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 6,
+      "rut": "21483122-8",
+      "apellido_paterno": "CARABANTE",
+      "apellido_materno": "AGÜERO",
+      "nombres": "DIEGO ROMÁN",
+      "nombre_completo": "CARABANTE AGÜERO, DIEGO ROMÁN",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 7,
+      "rut": "21525289-2",
+      "apellido_paterno": "CARCAMO",
+      "apellido_materno": "GONZALEZ",
+      "nombres": "JISELA AYELENE",
+      "nombre_completo": "CARCAMO GONZALEZ, JISELA AYELENE",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 8,
+      "rut": "21855399-0",
+      "apellido_paterno": "CATALÁN",
+      "apellido_materno": "PUNOÑANCO",
+      "nombres": "KATHALINA BELÉN",
+      "nombre_completo": "CATALÁN PUNOÑANCO, KATHALINA BELÉN",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 9,
+      "rut": "21720020-2",
+      "apellido_paterno": "CZISCHKE",
+      "apellido_materno": "MUÑOZ",
+      "nombres": "NICOLE",
+      "nombre_completo": "CZISCHKE MUÑOZ, NICOLE",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 10,
+      "rut": "21785446-6",
+      "apellido_paterno": "CÁRDENAS",
+      "apellido_materno": "MOMBERG",
+      "nombres": "NICOLÁS OSVALDO",
+      "nombre_completo": "CÁRDENAS MOMBERG, NICOLÁS OSVALDO",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 11,
+      "rut": "21150658-K",
+      "apellido_paterno": "FARÍAS",
+      "apellido_materno": "PINCHEIRA",
+      "nombres": "BASTIÁN IGNACIO",
+      "nombre_completo": "FARÍAS PINCHEIRA, BASTIÁN IGNACIO",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 12,
+      "rut": "21248476-8",
+      "apellido_paterno": "GUTIÉRREZ",
+      "apellido_materno": "PROVOSTE",
+      "nombres": "SOFÍA ALICIA",
+      "nombre_completo": "GUTIÉRREZ PROVOSTE, SOFÍA ALICIA",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 13,
+      "rut": "21352590-5",
+      "apellido_paterno": "HINOSTROZA",
+      "apellido_materno": "WINCKLER",
+      "nombres": "DIEGO IGNACIO",
+      "nombre_completo": "HINOSTROZA WINCKLER, DIEGO IGNACIO",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 14,
+      "rut": "21605217-K",
+      "apellido_paterno": "JARA",
+      "apellido_materno": "SALAZAR",
+      "nombres": "CAMILA IGNACIA",
+      "nombre_completo": "JARA SALAZAR, CAMILA IGNACIA",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 15,
+      "rut": "20738729-0",
+      "apellido_paterno": "LAVOZ",
+      "apellido_materno": "GOMEZ",
+      "nombres": "SEBASTIAN IGNACIO",
+      "nombre_completo": "LAVOZ GOMEZ, SEBASTIAN IGNACIO",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 16,
+      "rut": "21356354-8",
+      "apellido_paterno": "LEAL",
+      "apellido_materno": "BESEMER",
+      "nombres": "DAVID EDUARDO",
+      "nombre_completo": "LEAL BESEMER, DAVID EDUARDO",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 17,
+      "rut": "21839065-K",
+      "apellido_paterno": "LORCA",
+      "apellido_materno": "MILLACÁN",
+      "nombres": "JAVIERA MILLARAY",
+      "nombre_completo": "LORCA MILLACÁN, JAVIERA MILLARAY",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 18,
+      "rut": "21225374-K",
+      "apellido_paterno": "MANSILLA",
+      "apellido_materno": "CÁRDENAS",
+      "nombres": "SCARLETH SOFÍA",
+      "nombre_completo": "MANSILLA CÁRDENAS, SCARLETH SOFÍA",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 19,
+      "rut": "21631151-5",
+      "apellido_paterno": "MARDONEZ",
+      "apellido_materno": "CALISTO",
+      "nombres": "LEANDRO MATÍAS",
+      "nombre_completo": "MARDONEZ CALISTO, LEANDRO MATÍAS",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 20,
+      "rut": "21455269-8",
+      "apellido_paterno": "MARIGUAL",
+      "apellido_materno": "SOTO",
+      "nombres": "CATALINA BELEN",
+      "nombre_completo": "MARIGUAL SOTO, CATALINA BELEN",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 21,
+      "rut": "20923406-8",
+      "apellido_paterno": "MIRANDA",
+      "apellido_materno": "TORRES",
+      "nombres": "FELIPE NICOLÁS",
+      "nombre_completo": "MIRANDA TORRES, FELIPE NICOLÁS",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 22,
+      "rut": "21089316-4",
+      "apellido_paterno": "MORAGA",
+      "apellido_materno": "RÍOS",
+      "nombres": "MAITE RAYEN",
+      "nombre_completo": "MORAGA RÍOS, MAITE RAYEN",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 23,
+      "rut": "21566882-7",
+      "apellido_paterno": "OJEDA",
+      "apellido_materno": "URIBE",
+      "nombres": "DANIXA SHIRLEY",
+      "nombre_completo": "OJEDA URIBE, DANIXA SHIRLEY",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 24,
+      "rut": "21412874-8",
+      "apellido_paterno": "OYARZO",
+      "apellido_materno": "VILLARROEL",
+      "nombres": "CARLOS FRANCISCO",
+      "nombre_completo": "OYARZO VILLARROEL, CARLOS FRANCISCO",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": true
+    },
+    {
+      "n": 25,
+      "rut": "21544660-3",
+      "apellido_paterno": "OYARZÚN",
+      "apellido_materno": "VEJAR",
+      "nombres": "JUAN CARLOS",
+      "nombre_completo": "OYARZÚN VEJAR, JUAN CARLOS",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 26,
+      "rut": "20952743-K",
+      "apellido_paterno": "OYARZÚN",
+      "apellido_materno": "KAUAK",
+      "nombres": "FELIPE ANDRÉS",
+      "nombre_completo": "OYARZÚN KAUAK, FELIPE ANDRÉS",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 27,
+      "rut": "21840686-6",
+      "apellido_paterno": "REYES",
+      "apellido_materno": "RODRÍGUEZ",
+      "nombres": "JUAN EDUARDO",
+      "nombre_completo": "REYES RODRÍGUEZ, JUAN EDUARDO",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 28,
+      "rut": "21774431-8",
+      "apellido_paterno": "ROSAS",
+      "apellido_materno": "PÉREZ",
+      "nombres": "JUAN IGNACIO",
+      "nombre_completo": "ROSAS PÉREZ, JUAN IGNACIO",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 29,
+      "rut": "21397633-8",
+      "apellido_paterno": "RUIZ",
+      "apellido_materno": "MANSILLA",
+      "nombres": "BARBARA ANDREA",
+      "nombre_completo": "RUIZ MANSILLA, BARBARA ANDREA",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 30,
+      "rut": "21696849-2",
+      "apellido_paterno": "SILVA",
+      "apellido_materno": "LEFI",
+      "nombres": "MILENCA ALONDRA",
+      "nombre_completo": "SILVA LEFI, MILENCA ALONDRA",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 31,
+      "rut": "21733172-2",
+      "apellido_paterno": "TOLEDO",
+      "apellido_materno": "OLIVA",
+      "nombres": "MATÍAS NICOLÁS",
+      "nombre_completo": "TOLEDO OLIVA, MATÍAS NICOLÁS",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 32,
+      "rut": "21838831-0",
+      "apellido_paterno": "TOLEDO",
+      "apellido_materno": "ASENJO",
+      "nombres": "FABIANA ROSÍO BELÉN",
+      "nombre_completo": "TOLEDO ASENJO, FABIANA ROSÍO BELÉN",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 33,
+      "rut": "21305882-7",
+      "apellido_paterno": "VALDEBENITO",
+      "apellido_materno": "SALVO",
+      "nombres": "MARÍA IGNACIA",
+      "nombre_completo": "VALDEBENITO SALVO, MARÍA IGNACIA",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 34,
+      "rut": "20953073-2",
+      "apellido_paterno": "VARGAS",
+      "apellido_materno": "ORTEGA",
+      "nombres": "MAURICIO ALEJANDRO",
+      "nombre_completo": "VARGAS ORTEGA, MAURICIO ALEJANDRO",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": true
+    },
+    {
+      "n": 35,
+      "rut": "21484329-3",
+      "apellido_paterno": "VARGAS",
+      "apellido_materno": "LLANQUIN",
+      "nombres": "MIGUEL ANGEL BLAS",
+      "nombre_completo": "VARGAS LLANQUIN, MIGUEL ANGEL BLAS",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 36,
+      "rut": "21308084-9",
+      "apellido_paterno": "VERGARA",
+      "apellido_materno": "ÁGUILA",
+      "nombres": "CRISTÓBAL BENJAMÍN",
+      "nombre_completo": "VERGARA ÁGUILA, CRISTÓBAL BENJAMÍN",
+      "tambien_en_fdic28": true,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 37,
+      "rut": "21598005-7",
+      "apellido_paterno": "ÁLVAREZ",
+      "apellido_materno": "CARREÓN",
+      "nombres": "FRANCO JAVIER",
+      "nombre_completo": "ÁLVAREZ CARREÓN, FRANCO JAVIER",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    },
+    {
+      "n": 38,
+      "rut": "21597991-1",
+      "apellido_paterno": "ÁLVAREZ",
+      "apellido_materno": "CARREÓN",
+      "nombres": "TOMÁS JAVIER",
+      "nombre_completo": "ÁLVAREZ CARREÓN, TOMÁS JAVIER",
+      "tambien_en_fdic28": false,
+      "tambien_en_efdi245": false
+    }
+  ]
+}
