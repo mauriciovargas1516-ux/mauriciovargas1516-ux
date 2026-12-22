@@ -1,0 +1,68 @@
+{
+  "actualizado": "2026-12-22 02:03:33",
+  "titulo": "Efecto de la tasa de interes y otras variables a la hora de que las empresas accedan a creditos y su relacion con la inversion en activos fijos y su capacidad exportadora",
+  "autor": "Mauricio Alejandro Vargas Ortega",
+  "profesor_guia": "Dr. Claudio Mancilla",
+  "profesor_modulo": "Francisco Mesa",
+  "modulo": "Taller de Investigacion I",
+  "fecha_propuesta": "2024-05",
+  "sede": "Osorno, Chile (ULagos)",
+  "fuente_datos": {
+    "encuesta": "Sexta Encuesta Longitudinal de Empresas (ELE 2019) - INE / Ministerio de Economia",
+    "muestra_empresas": 4478,
+    "sectores_foco": [
+      "Manufactura",
+      "Comercio al por mayor y al por menor",
+      "Mineria"
+    ],
+    "cuestionarios": [
+      "C1 Caracterizacion",
+      "C2 Contabilidad y Finanzas (Modulos 3 y 4)",
+      "C4 Mercados, Clientes y Proveedores (Modulo 7)"
+    ]
+  },
+  "estadisticas_clave_ele2019": {
+    "posee_linea_credito_pct": 58.0,
+    "posee_tarjeta_credito_bancaria_pct": 37.0,
+    "solicito_financiamiento_bancos_pct": 58.26,
+    "solicito_financiamiento_proveedores_pct": 36.0,
+    "obtuvo_prestamo_solicitado_pct": 27.98,
+    "no_solicito_credito_2019_pct": 97.12,
+    "solicito_y_fue_rechazado_pct": 2.14,
+    "inversion_maquinaria_y_herramientas_pct": 33.18,
+    "inversion_equipos_computacionales_pct": 30.57
+  },
+  "hipotesis_principal": "La disponibilidad de credito esta positivamente relacionada con la inversion en activos fijos y con la capacidad exportadora de las empresas.",
+  "diseno_econometrico": {
+    "tipo": "Cuantitativo, descriptivo y correlacional (Regresion Multiple)",
+    "variables_dependientes": {
+      "inversion_activos_fijos": "B088-B095 (foco B094)",
+      "capacidad_exportadora": "D178-D179"
+    },
+    "variables_independientes": {
+      "acceso_credito": "B001-B013",
+      "fuentes_financiamiento": "B015-B029",
+      "obtencion_prestamos": "B030",
+      "razones_solicitud": "B032-B087",
+      "dificultades_exportacion": "D149-D156"
+    },
+    "variables_control": {
+      "ingresos_2018_2019": "C001-C005 / C037-C041",
+      "gastos_2018_2019": "C006-C020 / C042-C056",
+      "stock_activos": "C021-C026 / C057-C062"
+    },
+    "validaciones": [
+      "t-test / F-test",
+      "VIF (Multicolinealidad)",
+      "Breusch-Pagan (Heterocedasticidad)",
+      "Shapiro-Wilk (Normalidad residuos)"
+    ],
+    "software": [
+      "R",
+      "STATA",
+      "SPSS",
+      "Python"
+    ]
+  },
+  "uso_estrategico_fdic35": "Base lista para continuar como Tesis Empirica en FDIC35 (28 SCT) o contrastar frente a proyecto aplicado ERP Insumaes."
+}
